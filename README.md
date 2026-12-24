@@ -1,5 +1,9 @@
 # narrative_dna
 
+> **Este proyecto se mudó.** El código vive en
+> [DataCollectionMov · narrative_dna](https://github.com/jcval94/DataCollectionMov/tree/main/discovery_labs/packages/narrative_dna) y las
+> transcripciones en [ytb_history](https://github.com/jcval94/ytb_history). No trabajes aquí: lee [MOVIDO.md](MOVIDO.md).
+
 Sistema **JSON-first** para convertir transcripciones de discursos en una representación estable, interpretable y auditable de ADN narrativo.
 
 > Implementar desde cero un MVP JSON-first para ADN narrativo estable, interpretable y auditable.

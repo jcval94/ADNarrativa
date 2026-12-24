@@ -1,0 +1,38 @@
+# Detiene los cambios a lo que ya se mudó y dice a dónde ir. Solo corre si un PR toca esos archivos.
+name: Esto se mudó
+
+on:
+  pull_request:
+    paths:
+      - "movido.json"
+      - "scripts/movido.py"
+      - "src"
+      - "src/**"
+      - "configs"
+      - "configs/**"
+      - "prompts"
+      - "prompts/**"
+      - "schemas"
+      - "schemas/**"
+      - "annotation_guidelines"
+      - "annotation_guidelines/**"
+      - "tests"
+      - "tests/**"
+      - "examples"
+      - "examples/**"
+      - "pyproject.toml"
+      - "pyproject.toml/**"
+      - "data"
+      - "data/**"
+
+permissions:
+  contents: read
+
+jobs:
+  movido:
+    name: Lo mudado se cambia en su nuevo repositorio
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/movido.py

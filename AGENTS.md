@@ -1,5 +1,9 @@
 # AGENTS.md
 
+> **Este proyecto se mudó.** El código vive en
+> [DataCollectionMov · narrative_dna](https://github.com/jcval94/DataCollectionMov/tree/main/discovery_labs/packages/narrative_dna) y las
+> transcripciones en [ytb_history](https://github.com/jcval94/ytb_history). No trabajes aquí: lee [MOVIDO.md](MOVIDO.md).
+
 Guía raíz para agentes de código que trabajen en `narrative_dna`.
 
 Este repositorio implementa un MVP **JSON-first** para convertir transcripciones en una representación estable, interpretable y auditable de ADN narrativo.
