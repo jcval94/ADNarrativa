@@ -1,5 +1,9 @@
 # CLAUDE.md
 
+> **Este proyecto se mudó.** El código vive en
+> [DataCollectionMov · narrative_dna](https://github.com/jcval94/DataCollectionMov/tree/main/discovery_labs/packages/narrative_dna) y las
+> transcripciones en [ytb_history](https://github.com/jcval94/ytb_history). No trabajes aquí: lee [MOVIDO.md](MOVIDO.md).
+
 Memoria de proyecto para Claude Code trabajando dentro de `narrative_dna`.
 
 ## Identidad del proyecto
